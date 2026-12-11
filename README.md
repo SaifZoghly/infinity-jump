@@ -3,7 +3,6 @@
   <p></p>
   <img width="900" height="500" alt="Screenshot 2026-12-11 193350" src="https://github.com/user-attachments/assets/a170919e-00af-4d02-b768-185c8c1c229e" />
   <p></p>
-  <a href="https://sarahzoghly.github.io/personal-website/" target="_blank">CLICK HERE TO TRY IT OUT!</a>
 </div>
 
 ## How to Run The Game.
