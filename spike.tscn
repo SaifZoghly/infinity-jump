@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bs1hvo3x5sjho" path="res://area_2d.gd" id="1_7k7bx"]
 [ext_resource type="Texture2D" uid="uid://cpbkbdib117r3" path="res://asset/Tilemap/spike.png" id="2_tggh8"]
+[ext_resource type="AudioStream" uid="uid://bhshn7c8px1s7" path="res://critical-hit.wav" id="3_tggh8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5sso0"]
 size = Vector2(13, 18)
@@ -21,5 +22,8 @@ texture_filter = 1
 position = Vector2(1, -2)
 scale = Vector2(1.375, 1.9531249)
 texture = ExtResource("2_tggh8")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Area2D" unique_id=292095167]
+stream = ExtResource("3_tggh8")
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

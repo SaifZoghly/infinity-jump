@@ -12,4 +12,5 @@ func _process(delta: float) -> void:
 
 
 func _on_pressed() -> void:
+	$AudioStreamPlayer2D.play()
 	get_tree().change_scene_to_file("res://title_screen.tscn")

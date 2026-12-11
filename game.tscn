@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bjus8c03vwgpv" path="res://asset/Tiles/Characters/tile_0016.png" id="1_e2o6t"]
 [ext_resource type="Script" uid="uid://dpnl01wnr1c1d" path="res://player.gd" id="1_feb5d"]
 [ext_resource type="Texture2D" uid="uid://bium36lbydor6" path="res://asset/Tiles/tile_0000.png" id="2_feb5d"]
+[ext_resource type="AudioStream" uid="uid://duvfu21rm5n61" path="res://jump.wav" id="3_215e1"]
 [ext_resource type="Texture2D" uid="uid://bop7mv7b2v3ot" path="res://asset/Tilemap/tilemap_packed.png" id="4_7jktm"]
 [ext_resource type="Texture2D" uid="uid://wommobbe2grl" path="res://asset/Tilemap/tilemap.png" id="5_ryrav"]
 [ext_resource type="Texture2D" uid="uid://c3thxwnd20mme" path="res://asset/Tiles/Backgrounds/tile_0019.png" id="6_eow3j"]
@@ -547,6 +548,9 @@ position = Vector2(0.37808228, -0.19207764)
 rotation = 0.5285091
 scale = Vector2(0.96060133, 0.8393604)
 texture = ExtResource("1_e2o6t")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="player" unique_id=431738086]
+stream = ExtResource("3_215e1")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1801362234]
 position = Vector2(2, -1)

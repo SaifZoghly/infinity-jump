@@ -8,6 +8,7 @@ func _physics_process(delta):
 
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = -jump_power
+		$AudioStreamPlayer2D.play()
 	if Input.is_action_pressed("right"):
 		position.x += speed * delta
 		$Sprite2D.flip_h = true

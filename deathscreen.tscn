@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bjdr5dtvo3705" path="res://asset/Tiles/tile_0112.png" id="1_tnnxq"]
 [ext_resource type="Script" uid="uid://dbl58odtp4k3o" path="res://button.gd" id="2_5mq0c"]
 [ext_resource type="Script" uid="uid://bx00r5or40snu" path="res://button6.gd" id="2_elkug"]
+[ext_resource type="AudioStream" uid="uid://mnlbqvd7vxjd" path="res://click.wav" id="3_elkug"]
 
 [node name="deathscreen" type="Node2D" unique_id=347544577]
 
@@ -31,6 +32,9 @@ icon_alignment = 2
 expand_icon = true
 script = ExtResource("2_elkug")
 
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Button" unique_id=404308100]
+stream = ExtResource("3_elkug")
+
 [node name="Label" type="Label" parent="." unique_id=626081340]
 texture_filter = 1
 offset_left = 87.0
@@ -55,6 +59,9 @@ icon = ExtResource("1_ftl74")
 icon_alignment = 2
 expand_icon = true
 script = ExtResource("2_5mq0c")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Button2" unique_id=1933596113]
+stream = ExtResource("3_elkug")
 
 [connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
 [connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]

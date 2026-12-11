@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cj08ocng8vup1" path="res://asset/Tiles/tile_0084.png" id="1_c1t8d"]
 [ext_resource type="Script" uid="uid://ndqip8o0imyn" path="res://button5.gd" id="2_g4wvt"]
+[ext_resource type="AudioStream" uid="uid://mnlbqvd7vxjd" path="res://click.wav" id="3_g4wvt"]
 
 [node name="CREDITS" type="Node2D" unique_id=1399027238]
 
@@ -28,6 +29,9 @@ icon = ExtResource("1_c1t8d")
 icon_alignment = 2
 expand_icon = true
 script = ExtResource("2_g4wvt")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Button" unique_id=1932565334]
+stream = ExtResource("3_g4wvt")
 
 [node name="Label" type="Label" parent="." unique_id=1443426779]
 texture_filter = 1
@@ -93,19 +97,19 @@ offset_right = 723.0
 offset_bottom = 278.0
 theme_override_colors/font_color = Color(0.5284122, 0.72008115, 1, 1)
 theme_override_font_sizes/font_size = 48
-text = "Construct 3 (free edition)"
+text = "Pixel Platformer by Kenney"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Label7" type="Label" parent="." unique_id=1019968967]
 texture_filter = 1
-offset_left = -107.0
-offset_top = 228.0
-offset_right = 283.89557
-offset_bottom = 403.0
+offset_left = -91.0
+offset_top = 231.0
+offset_right = 299.89557
+offset_bottom = 406.0
 theme_override_colors/font_color = Color(0.5284122, 0.72008115, 1, 1)
 theme_override_font_sizes/font_size = 48
-text = "By me :D"
+text = "PixelArtVx"
 horizontal_alignment = 1
 vertical_alignment = 1
 
