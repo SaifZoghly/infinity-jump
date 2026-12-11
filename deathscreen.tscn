@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://0kn712bk6q02"]
+
+[ext_resource type="Texture2D" uid="uid://cj08ocng8vup1" path="res://asset/Tiles/tile_0084.png" id="1_ftl74"]
+[ext_resource type="Texture2D" uid="uid://bjdr5dtvo3705" path="res://asset/Tiles/tile_0112.png" id="1_tnnxq"]
+[ext_resource type="Script" uid="uid://dbl58odtp4k3o" path="res://button.gd" id="2_5mq0c"]
+[ext_resource type="Script" uid="uid://bx00r5or40snu" path="res://button6.gd" id="2_elkug"]
+
+[node name="deathscreen" type="Node2D" unique_id=347544577]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=245919613]
+offset_left = -182.0
+offset_top = -156.0
+offset_right = 1466.0
+offset_bottom = 827.0
+color = Color(0, 0, 0, 1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1563239831]
+position = Vector2(472, 264)
+
+[node name="Button" type="Button" parent="." unique_id=563779141]
+texture_filter = 1
+offset_left = 495.0
+offset_top = 408.0
+offset_right = 964.0
+offset_bottom = 504.0
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "Title Screen"
+icon = ExtResource("1_tnnxq")
+icon_alignment = 2
+expand_icon = true
+script = ExtResource("2_elkug")
+
+[node name="Label" type="Label" parent="." unique_id=626081340]
+texture_filter = 1
+offset_left = 87.0
+offset_top = 46.0
+offset_right = 868.0
+offset_bottom = 295.0
+theme_override_font_sizes/font_size = 128
+text = "GAME OVER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button2" type="Button" parent="." unique_id=1081693151]
+texture_filter = 1
+offset_left = 59.0
+offset_top = 401.0
+offset_right = 338.0
+offset_bottom = 497.0
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "Retry"
+icon = ExtResource("1_ftl74")
+icon_alignment = 2
+expand_icon = true
+script = ExtResource("2_5mq0c")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]

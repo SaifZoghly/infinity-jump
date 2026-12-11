@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://cueaww5ua5t6x"]
+
+[ext_resource type="Texture2D" uid="uid://b7cfxtyg2q3h1" path="res://asset/Tiles/Backgrounds/tile_0016.png" id="1_jqemp"]
+[ext_resource type="Texture2D" uid="uid://cj08ocng8vup1" path="res://asset/Tiles/tile_0084.png" id="2_013yr"]
+[ext_resource type="Script" uid="uid://b4tduvanopvp4" path="res://button2.gd" id="3_8vmu4"]
+[ext_resource type="Texture2D" uid="uid://dw5t70v4v7ec3" path="res://asset/Tiles/tile_0158.png" id="4_xfn3p"]
+[ext_resource type="Script" uid="uid://c33lhhgambfy" path="res://button3.gd" id="5_rhgbh"]
+[ext_resource type="Texture2D" uid="uid://uhlt3aosbpsx" path="res://asset/Tiles/tile_0027.png" id="6_skmiq"]
+[ext_resource type="Script" uid="uid://ch4bw1msvkdxa" path="res://button4.gd" id="7_lf08s"]
+[ext_resource type="Texture2D" uid="uid://cpbkbdib117r3" path="res://asset/Tilemap/spike.png" id="9_8vmu4"]
+[ext_resource type="Texture2D" uid="uid://cs807xpn1x75d" path="res://asset/Tiles/Characters/tile_0015.png" id="9_xfn3p"]
+
+[node name="Title Screen" type="Node2D" unique_id=1688951132]
+
+[node name="Tile0016" type="Sprite2D" parent="." unique_id=159125192]
+position = Vector2(0, 9.536743e-07)
+scale = Vector2(63.000004, 36.406246)
+texture = ExtResource("1_jqemp")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=283320818]
+
+[node name="Button" type="Button" parent="." unique_id=633449452]
+texture_filter = 1
+offset_left = -149.0
+offset_top = -21.0
+offset_right = 130.0
+offset_bottom = 75.0
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "Start"
+icon = ExtResource("2_013yr")
+icon_alignment = 2
+expand_icon = true
+script = ExtResource("3_8vmu4")
+
+[node name="Label" type="Label" parent="." unique_id=722840415]
+texture_filter = 1
+offset_left = -477.0
+offset_top = -307.0
+offset_right = 420.0
+offset_bottom = -58.0
+theme_override_font_sizes/font_size = 128
+text = "INFINITY JUMP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button2" type="Button" parent="." unique_id=626634779]
+texture_filter = 1
+offset_left = -149.0
+offset_top = 183.0
+offset_right = 130.0
+offset_bottom = 279.0
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "Exit"
+icon = ExtResource("4_xfn3p")
+icon_alignment = 2
+expand_icon = true
+script = ExtResource("5_rhgbh")
+
+[node name="Button3" type="Button" parent="." unique_id=2125372923]
+texture_filter = 1
+offset_left = -149.0
+offset_top = 82.0
+offset_right = 130.0
+offset_bottom = 178.0
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "Credits"
+icon = ExtResource("6_skmiq")
+icon_alignment = 2
+expand_icon = true
+script = ExtResource("7_lf08s")
+
+[node name="Tile0015" type="Sprite2D" parent="." unique_id=1708314362]
+texture_filter = 1
+position = Vector2(-397, 124.000015)
+rotation = 0.43880916
+scale = Vector2(12.134224, 12.134224)
+texture = ExtResource("9_xfn3p")
+
+[node name="Spike" type="Sprite2D" parent="." unique_id=1180713388]
+texture_filter = 1
+position = Vector2(402.99997, 187)
+rotation = 0.30500636
+scale = Vector2(21.968752, 21.968752)
+texture = ExtResource("9_8vmu4")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]
+[connection signal="pressed" from="Button3" to="Button3" method="_on_pressed"]

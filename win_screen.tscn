@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://dopugqp0xfmcc"]
+
+[ext_resource type="Texture2D" uid="uid://ctqt66gr7urwa" path="res://asset/Tiles/tile_0111.png" id="1_26557"]
+[ext_resource type="Texture2D" uid="uid://cj08ocng8vup1" path="res://asset/Tiles/tile_0084.png" id="1_wmwda"]
+[ext_resource type="Script" uid="uid://dbl58odtp4k3o" path="res://button.gd" id="2_l5t5q"]
+[ext_resource type="Texture2D" uid="uid://bh0h5ku607ie1" path="res://asset/Tiles/tile_0067.png" id="3_l5t5q"]
+[ext_resource type="Script" uid="uid://bx00r5or40snu" path="res://button6.gd" id="5_luvg0"]
+
+[node name="win screen" type="Node2D" unique_id=495660865]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1942597509]
+offset_left = -225.0
+offset_top = -257.0
+offset_right = 1423.0
+offset_bottom = 726.0
+color = Color(0.5592576, 0.3415334, 0.42592838, 1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=701939214]
+position = Vector2(429, 163)
+
+[node name="Button" type="Button" parent="." unique_id=1849192116]
+texture_filter = 1
+offset_left = 380.0
+offset_top = 245.0
+offset_right = 866.0
+offset_bottom = 341.0
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "Play Again"
+icon = ExtResource("1_26557")
+icon_alignment = 2
+expand_icon = true
+script = ExtResource("2_l5t5q")
+
+[node name="Label" type="Label" parent="." unique_id=130321668]
+texture_filter = 1
+offset_left = 44.0
+offset_top = -55.0
+offset_right = 825.0
+offset_bottom = 194.0
+theme_override_font_sizes/font_size = 128
+text = "YOU WON!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Tile0067" type="Sprite2D" parent="." unique_id=1466084502]
+texture_filter = 1
+position = Vector2(119.00003, 324.00003)
+scale = Vector2(19.722221, 19.722221)
+texture = ExtResource("3_l5t5q")
+
+[node name="Button2" type="Button" parent="." unique_id=251136539]
+texture_filter = 1
+offset_left = 382.0
+offset_top = 395.0
+offset_right = 868.0
+offset_bottom = 491.0
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "Title Screen"
+icon = ExtResource("1_wmwda")
+icon_alignment = 2
+expand_icon = true
+script = ExtResource("5_luvg0")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]

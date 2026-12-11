@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://3uibvtpe7c8o"]
+
+[ext_resource type="Texture2D" uid="uid://cj08ocng8vup1" path="res://asset/Tiles/tile_0084.png" id="1_c1t8d"]
+[ext_resource type="Script" uid="uid://ndqip8o0imyn" path="res://button5.gd" id="2_g4wvt"]
+
+[node name="CREDITS" type="Node2D" unique_id=1399027238]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1338532551]
+offset_left = -217.0
+offset_top = -135.0
+offset_right = 1431.0
+offset_bottom = 848.0
+color = Color(0.3185453, 0.447555, 0.43796527, 1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=909502923]
+position = Vector2(437, 285)
+
+[node name="Button" type="Button" parent="." unique_id=1569005631]
+texture_filter = 1
+offset_left = 568.0
+offset_top = 531.0
+offset_right = 1054.0
+offset_bottom = 627.0
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "Go back"
+icon = ExtResource("1_c1t8d")
+icon_alignment = 2
+expand_icon = true
+script = ExtResource("2_g4wvt")
+
+[node name="Label" type="Label" parent="." unique_id=1443426779]
+texture_filter = 1
+offset_left = 14.0
+offset_top = -64.0
+offset_right = 795.0
+offset_bottom = 185.0
+theme_override_font_sizes/font_size = 128
+text = "CREDITS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=2117057077]
+texture_filter = 1
+offset_left = -212.0
+offset_top = 355.0
+offset_right = 178.89557
+offset_bottom = 530.0
+theme_override_font_sizes/font_size = 48
+text = "Everything else:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=895646669]
+texture_filter = 1
+offset_left = -199.0
+offset_top = 101.0
+offset_right = 145.0
+offset_bottom = 276.0
+theme_override_font_sizes/font_size = 48
+text = "Most Textures:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=1424391430]
+texture_filter = 1
+offset_left = -204.0
+offset_top = 273.0
+offset_right = -2.1044312
+offset_bottom = 357.0
+theme_override_font_sizes/font_size = 48
+text = "Sounds:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="." unique_id=2017500024]
+texture_filter = 1
+offset_left = 73.0
+offset_top = 358.0
+offset_right = 463.89557
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(0.5284122, 0.72008115, 1, 1)
+theme_override_font_sizes/font_size = 48
+text = "By me :D"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="." unique_id=634038292]
+texture_filter = 1
+offset_left = 144.0
+offset_top = 103.0
+offset_right = 723.0
+offset_bottom = 278.0
+theme_override_colors/font_color = Color(0.5284122, 0.72008115, 1, 1)
+theme_override_font_sizes/font_size = 48
+text = "Construct 3 (free edition)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label7" type="Label" parent="." unique_id=1019968967]
+texture_filter = 1
+offset_left = -107.0
+offset_top = 228.0
+offset_right = 283.89557
+offset_bottom = 403.0
+theme_override_colors/font_color = Color(0.5284122, 0.72008115, 1, 1)
+theme_override_font_sizes/font_size = 48
+text = "By me :D"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
