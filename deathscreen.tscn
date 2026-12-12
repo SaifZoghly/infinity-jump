@@ -9,10 +9,10 @@
 [node name="deathscreen" type="Node2D" unique_id=347544577]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=245919613]
-offset_left = -182.0
-offset_top = -156.0
-offset_right = 1466.0
-offset_bottom = 827.0
+offset_left = -1177.3936
+offset_top = -707.0
+offset_right = 2155.0
+offset_bottom = 1318.0
 color = Color(0, 0, 0, 1)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1563239831]

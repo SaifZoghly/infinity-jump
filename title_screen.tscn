@@ -14,8 +14,8 @@
 [node name="Title Screen" type="Node2D" unique_id=1688951132]
 
 [node name="Tile0016" type="Sprite2D" parent="." unique_id=159125192]
-position = Vector2(0, 9.536743e-07)
-scale = Vector2(63.000004, 36.406246)
+position = Vector2(143.00003, 82.63641)
+scale = Vector2(113.58334, 65.637184)
 texture = ExtResource("1_jqemp")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=283320818]

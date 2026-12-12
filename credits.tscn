@@ -7,10 +7,10 @@
 [node name="CREDITS" type="Node2D" unique_id=1399027238]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1338532551]
-offset_left = -217.0
-offset_top = -135.0
-offset_right = 1431.0
-offset_bottom = 848.0
+offset_left = -844.0112
+offset_top = -509.0
+offset_right = 1851.8015
+offset_bottom = 1099.0
 color = Color(0.3185453, 0.447555, 0.43796527, 1)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=909502923]
@@ -103,10 +103,10 @@ vertical_alignment = 1
 
 [node name="Label7" type="Label" parent="." unique_id=1019968967]
 texture_filter = 1
-offset_left = -91.0
-offset_top = 231.0
-offset_right = 299.89557
-offset_bottom = 406.0
+offset_left = -84.0
+offset_top = 228.0
+offset_right = 306.89557
+offset_bottom = 403.0
 theme_override_colors/font_color = Color(0.5284122, 0.72008115, 1, 1)
 theme_override_font_sizes/font_size = 48
 text = "PixelArtVx"

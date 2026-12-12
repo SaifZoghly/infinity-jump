@@ -10,10 +10,10 @@
 [node name="win screen" type="Node2D" unique_id=495660865]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1942597509]
-offset_left = -225.0
-offset_top = -257.0
-offset_right = 1423.0
-offset_bottom = 726.0
+offset_left = -1059.6848
+offset_top = -691.0
+offset_right = 1956.3394
+offset_bottom = 1108.0
 color = Color(0.5592576, 0.3415334, 0.42592838, 1)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=701939214]
